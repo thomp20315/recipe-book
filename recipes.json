@@ -26991,5 +26991,63 @@
   "tags": [
    "Breakfast"
   ]
+ },
+ {
+  "id": "beef-shawarma-chuck-roast",
+  "title": "Beef Shawarma Chuck Roast",
+  "description": "Chuck roast seasoned with shawarma-style spices and braised in bone broth, then shredded and baked with eggplant, red onion, red bell pepper and chickpeas. It's finished with dollops of garlicky tahini Greek yogurt sauce, parsley, Aleppo pepper and lemon. A one-pan, high-protein Mediterranean dinner from Shredhappens. The caption gives no amounts for the red onion or red bell pepper, and no servings.",
+  "servings": null,
+  "prepTime": "15 min",
+  "cookTime": "3 hr 50 min-3 hr 55 min",
+  "totalTime": "about 4 hr 10 min",
+  "image": "images/beef-shawarma-chuck-roast.jpg",
+  "imageUrl": null,
+  "source": "https://www.tiktok.com/@ketorecipes/video/7724134566016863502",
+  "sourceName": "Shredhappens (@ketorecipes on TikTok)",
+  "ingredients": [
+   "For the Beef",
+   "2 lbs chuck roast",
+   "Salt + pepper",
+   "1 tbsp smoked paprika",
+   "1 tbsp garlic powder",
+   "1 tbsp Aleppo pepper",
+   "1 tbsp thyme (or oregano)",
+   "1/2 tbsp ground cumin",
+   "1/2 tsp cinnamon",
+   "6 garlic cloves",
+   "24 oz bone broth",
+   "Veggies",
+   "1 medium eggplant",
+   "Red onion",
+   "Red bell pepper",
+   "15 oz can chickpeas",
+   "Salt + pepper",
+   "Garlicky Tahini Sauce",
+   "1/2 cup plain Greek yogurt",
+   "2 tbsp tahini",
+   "Juice of half a lemon",
+   "1 garlic clove, finely grated",
+   "Pinch salt",
+   "1-2 tbsp water",
+   "For Serving",
+   "Fresh parsley",
+   "Aleppo pepper",
+   "Lemon juice"
+  ],
+  "steps": [
+   "Preheat the oven to 350°F. Grab an oven-safe dish with a lid and place the chuck roast at the base.",
+   "Season the roast generously on both sides with salt, pepper and all the spices listed above.",
+   "Toss in the garlic cloves, pour in the 24 oz bone broth, cover, and bake at 350°F for 3 hours.",
+   "While that's going, cut the veggies and drain and rinse the chickpeas.",
+   "Remove the beef from the oven and shred it with 2 forks. Toss in the veggies and chickpeas, mix well, and put it back in the oven covered at 400°F for 40 minutes. Then remove the lid and cook another 10-15 minutes so the vegetables get tender and everything gets a little color.",
+   "For the sauce, mix the Greek yogurt, tahini, lemon juice, garlic and salt. Add a little water until it's creamy and drizzleable.",
+   "Top everything with fresh parsley, the garlicky tahini yogurt sauce, Aleppo pepper and lemon juice."
+  ],
+  "sourcePost": "https://www.tiktok.com/t/ZPF7jdmQ7/",
+  "addedBy": "Mom",
+  "added": "2026-12-30T03:50:01.463Z",
+  "tags": [
+   "Dinner"
+  ]
  }
 ]
