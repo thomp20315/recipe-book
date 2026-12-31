@@ -27089,5 +27089,44 @@
    "Crockpot Meals",
    "Dinner"
   ]
+ },
+ {
+  "id": "sheet-pan-chicken-thigh-fajitas",
+  "title": "Sheet Pan Chicken Thigh Fajitas",
+  "description": "Boneless skinless chicken thighs seasoned with chili powder, cumin, dried cilantro, garlic powder, salt, pepper and lime juice, baked on one sheet pan with sliced bell peppers and onions, then topped with fresh cilantro. Serve in flour tortillas with guacamole or pico de gallo, or over Spanish rice with white queso. An easy, budget-friendly sheet pan dinner from Luke Brown of Cooking in the Midwest. The recipe gives no amounts for the salt, pepper and garlic powder used on the peppers and onions, or for the fresh cilantro.",
+  "servings": "6",
+  "prepTime": "10 min",
+  "cookTime": "37 min",
+  "totalTime": null,
+  "image": "images/sheet-pan-chicken-thigh-fajitas.jpg",
+  "imageUrl": null,
+  "source": "https://cookinginthemidwest.com/blog/sheet-pan-chicken-thigh-fajitas/",
+  "sourceName": "Cooking in the Midwest (Luke Brown, from Facebook @Cookinginthemidwest)",
+  "ingredients": [
+   "2 1/2 lbs boneless skinless chicken thighs",
+   "1-2 tbsp oil",
+   "1 tsp each salt and pepper",
+   "2 tsp each cumin, dried cilantro, garlic powder",
+   "4 tsp chili powder",
+   "1 lime, juiced",
+   "4 bell peppers, sliced",
+   "1 large onion, sliced",
+   "Salt, pepper, garlic powder (for the peppers and onions; amounts not given)",
+   "Fresh cilantro (amount not given)"
+  ],
+  "steps": [
+   "First, slice all of the peppers and the onion. Spray a large sheet pan with cooking spray and add the peppers and onions. Drizzle them with a little bit of oil and season them with some salt, pepper, and garlic powder.",
+   "Next, add about 2 1/2 lbs of boneless skinless chicken thighs to a bowl and add some oil. Season with salt, pepper, cumin, dried cilantro, garlic powder, and chili powder. Add the juice of one lime and stir everything together well until the chicken is well coated in seasoning.",
+   "Add the seasoned chicken thighs to the sheet pan. I like to make little holes between the peppers and onions for each chicken thigh.",
+   "Bake in the oven at 400 degrees F for about 35 minutes, or until the chicken reaches an internal temp of at least 165 degrees F. I personally like them cooked closer to 185 degrees F.",
+   "Pour off any extra liquid (if needed) and broil for a couple of minutes if desired. We like to get a little char on the veggies under the broiler.",
+   "Top the sheet pan with cilantro. Serve with tortillas, homemade guac, or some pico de gallo! This is also really good served over some Spanish rice with white queso if you aren't feeling tortillas."
+  ],
+  "sourcePost": "https://www.facebook.com/share/r/1E3SHAHjYX/?mibextid=wwXIfr",
+  "addedBy": "Mom",
+  "added": "2026-12-31T03:20:40.421Z",
+  "tags": [
+   "Dinner"
+  ]
  }
 ]
