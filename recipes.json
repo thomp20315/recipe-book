@@ -27128,5 +27128,51 @@
   "tags": [
    "Dinner"
   ]
+ },
+ {
+  "id": "sick-day-italian-penicillin-pastina",
+  "title": "Sick Day Italian Penicillin (Pastina Soup)",
+  "description": "America Grace's sick day recipe, which she calls liquid gold: onion, celery, carrots and garlic simmered in chicken bone broth with a Parmesan rind, turmeric, chicken bouillon, bay leaves and cracked pepper, then blended smooth. Served over pastina tossed with butter, Parmesan and an egg, and topped with more Parmesan. The recipe gives no amounts for the pastina, Parmesan, Parmesan rind, turmeric or bouillon.",
+  "servings": null,
+  "prepTime": null,
+  "cookTime": null,
+  "totalTime": null,
+  "image": "images/sick-day-italian-penicillin-pastina.jpg",
+  "imageUrl": null,
+  "source": "https://www.instagram.com/reel/DdJd-VBhV2T/",
+  "sourceName": "Instagram (@americagraceeee, AmericaGrace)",
+  "ingredients": [
+   "1 onion, diced",
+   "6 stalks celery",
+   "3-4 carrots",
+   "6 garlic cloves",
+   "2 cartons chicken stock or bone broth",
+   "Parmesan rind (amount not given)",
+   "Turmeric, for color (amount not given)",
+   "Better Than Bouillon chicken base (amount not given)",
+   "2 bay leaves",
+   "Fresh cracked pepper",
+   "Pastina (small pasta; amount not given)",
+   "2 tbsp butter",
+   "Fresh Parmesan (amount not given)",
+   "1 egg"
+  ],
+  "steps": [
+   "Dice the onion, celery, carrots and garlic and put them all in a big pot.",
+   "Pour in 2 cartons of chicken bone broth (regular chicken broth or stock is fine) to completely cover the veggies.",
+   "Add a Parmesan rind, some turmeric for color, some Better Than Bouillon chicken base, 2 bay leaves and freshly cracked pepper.",
+   "Cover, set over high heat and let it come to a boil.",
+   "Meanwhile, cook the pastina (a very small pasta) according to the package. After it is cooked, stir in 2 tbsp butter, some fresh Parmesan and an egg (she says she normally adds an egg). Set the pastina aside.",
+   "Once the veggies are fork-tender, remove the Parmesan rind and the 2 bay leaves. Transfer the vegetables to a blender with a little of the liquid and blend until smooth.",
+   "Pour the blended soup back into the pot and let it simmer on low for a little bit.",
+   "Put the pastina in a bowl, ladle the broth over it and top with more fresh Parmesan and cracked pepper.",
+   "Tip: freeze some of the broth so it's easy to reheat the next time you're sick."
+  ],
+  "sourcePost": "https://www.instagram.com/reel/DdJd-VBhV2T/",
+  "addedBy": "Mom",
+  "added": "2026-12-31T21:09:38.227Z",
+  "tags": [
+   "Soup"
+  ]
  }
 ]
