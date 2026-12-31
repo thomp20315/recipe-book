@@ -27049,5 +27049,45 @@
   "tags": [
    "Dinner"
   ]
+ },
+ {
+  "id": "slow-cooker-curry-chicken-rice-veggies",
+  "title": "Slow Cooker Curry Chicken, Rice & Veggies",
+  "description": "A dump-and-go slow cooker dinner of chicken breasts, brown rice, broccoli, red bell pepper and onion simmered in a creamy coconut red curry sauce made with bone broth, red curry paste, curry powder and garlic powder. Brigitte created this slow cooker version of her viral dump-and-bake curry chicken and rice using red curry paste and ingredients found at most grocery stores. Serves 5-6.",
+  "servings": "5-6",
+  "prepTime": null,
+  "cookTime": "about 4 hr (LOW)",
+  "totalTime": null,
+  "image": "images/slow-cooker-curry-chicken-rice-veggies.jpg",
+  "imageUrl": null,
+  "source": "https://www.instagram.com/reel/DhlWOsUiglo/",
+  "sourceName": "Brigitte (@cooking.with.brig on Instagram)",
+  "ingredients": [
+   "1½-2 lbs boneless, skinless chicken breasts",
+   "1½ cups uncooked brown rice, rinsed",
+   "1 can full-fat coconut milk",
+   "2½ cups bone broth or chicken broth",
+   "2-4 tbsp red curry paste, depending on your flavor and spice preference",
+   "1 tsp garlic powder",
+   "2 tsp curry powder",
+   "½ tsp salt",
+   "1 red bell pepper, chopped",
+   "½ yellow onion, sliced or diced",
+   "2-3 cups chopped broccoli florets"
+  ],
+  "steps": [
+   "Add the rinsed brown rice, coconut milk, broth, red curry paste, garlic powder, curry powder and salt to your slow cooker. Stir until well combined.",
+   "Add the chicken breasts, red bell pepper and onion.",
+   "Cover and cook on LOW for approximately 4 hours total, stirring thoroughly halfway through to help the rice cook evenly and adding the chopped broccoli during the final 15 minutes of cooking.",
+   "Once the rice is tender, the broccoli is cooked to your liking and the chicken reaches an internal temperature of at least 165°F, shred or chop the chicken, stir everything together and enjoy!",
+   "Notes: Brown rice is used instead of jasmine rice because it holds up better in the slow cooker. Cooking times can vary depending on your slow cooker. If the rice isn't tender after 4 hours, allow additional cooking time. Adjust the amount of red curry paste based on your preferred flavor and spice level."
+  ],
+  "sourcePost": "https://www.instagram.com/reel/DhlWOsUiglo/?lqvp=MTh5aHEzcG41eXFjcA==",
+  "addedBy": "Mom",
+  "added": "2026-12-31T02:28:20.110Z",
+  "tags": [
+   "Crockpot Meals",
+   "Dinner"
+  ]
  }
 ]
